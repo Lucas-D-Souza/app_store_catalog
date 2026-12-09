@@ -1,1 +1,37 @@
-
+[
+  {
+    "id": "factory",
+    "name": "T-Watch Factory OS",
+    "version": "1.0.0",
+    "type": "sys",
+    "description": "Sistema base ESP-Brookesia",
+    "size": 3500000
+  },
+  {
+    "id": "flasher",
+    "name": "Factory Flasher",
+    "version": "1.0.0",
+    "type": "tool",
+    "hidden": true,
+    "description": "Gravador seguro da particao factory",
+    "size": 450000
+  },
+  {
+    "id": "gbc",
+    "name": "Game Boy Color",
+    "version": "1.0.0",
+    "type": "app",
+    "description": "Emulador GBC para T-Watch Ultra",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/gbc.png",
+    "size": 950000
+  },
+  {
+    "id": "bruce",
+    "name": "Bruce Firmware",
+    "version": "1.9.0",
+    "type": "app",
+    "description": "Suite RF, Wi-Fi, BLE, NFC e LoRa",
+    "url": "https://github.com/Lucas-D-Souza/apt_bruce/releases/latest/download/bruce_twatch_app.bin",
+    "size": 3250000
+  }
+]
