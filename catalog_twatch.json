@@ -2,7 +2,7 @@
   {
     "id": "factory",
     "name": "T-Watch Factory OS",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "type": "sys",
     "description": "Sistema base ESP-Brookesia",
     "size": 3500000
