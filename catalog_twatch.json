@@ -4,7 +4,7 @@
     "name": "T-Watch Factory OS",
     "version": "1.0.1",
     "type": "sys",
-    "repo": "app_factory"
+    "repo": "app_factory",
     "description": "Sistema base ESP-Brookesia",
     "size": 3500000
   },
