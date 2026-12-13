@@ -2,7 +2,7 @@
   {
     "id": "factory",
     "name": "T-Watch Factory OS",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "type": "sys",
     "repo": "app_factory",
     "asset": "apt_factory.bin",
@@ -23,6 +23,8 @@
     "name": "Game Boy Color",
     "version": "1.0.0",
     "type": "app",
+    "repo": "apt_gbc",
+    "asset": "apt_gbc.bin",
     "description": "Emulador GBC para T-Watch Ultra",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/gbc.png",
     "size": 950000
@@ -32,6 +34,8 @@
     "name": "SSH Client",
     "version": "1.0.0",
     "type": "app",
+    "repo": "apt_ssh",
+    "asset": "apt_ssh.bin",
     "description": "Cliente para acesso remoto via SSH",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/ssh.png",
     "size": 950000
@@ -41,6 +45,8 @@
     "name": "NES",
     "version": "1.0.0",
     "type": "app",
+    "repo": "apt_nes",
+    "asset": "apt_nes.bin",
     "description": "Emulador NES para T-Watch Ultra",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/nes.png",
     "size": 950000
