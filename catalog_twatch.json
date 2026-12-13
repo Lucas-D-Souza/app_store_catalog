@@ -28,6 +28,24 @@
     "size": 950000
   },
   {
+    "id": "ssh",
+    "name": "SSH Client",
+    "version": "1.0.0",
+    "type": "app",
+    "description": "Cliente para acesso remoto via SSH",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/ssh.png",
+    "size": 950000
+  },
+  {
+    "id": "nes",
+    "name": "NES",
+    "version": "1.0.0",
+    "type": "app",
+    "description": "Emulador NES para T-Watch Ultra",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/nes.png",
+    "size": 950000
+  },
+  {
     "id": "bruce",
     "name": "Bruce Firmware",
     "version": "1.9.0",
