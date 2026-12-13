@@ -2,7 +2,7 @@
   {
     "id": "factory",
     "name": "T-Watch Factory OS",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "type": "sys",
     "repo": "app_factory",
     "asset": "apt_factory.bin",
