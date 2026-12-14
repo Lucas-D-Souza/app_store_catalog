@@ -55,14 +55,25 @@
   },
   {
     "id": "sms",
-    "name": "SMS",
+    "name": "Master System",
     "version": "1.0.0",
     "type": "app",
     "repo": "apt_sms",
     "asset": "apt_sms.bin",
-    "description": "Emulador Sega Master System para T-Watch Ultra",
+    "description": "Emulador Master System para T-Watch Ultra",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/sms.png",
     "size": 874986
+  },
+  {
+    "id": "pce",
+    "name": "PC Engine",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_pce",
+    "asset": "apt_pce.bin",
+    "description": "Emulador PC Engine para T-Watch Ultra",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/pce.png",
+    "size": 843214
   },
   {
     "id": "bruce",
