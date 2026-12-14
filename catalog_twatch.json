@@ -51,7 +51,7 @@
     "asset": "apt_nes.bin",
     "description": "Emulador NES para T-Watch Ultra",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/nes.png",
-    "size": 950000
+    "size": 918282
   },
   {
     "id": "bruce",
