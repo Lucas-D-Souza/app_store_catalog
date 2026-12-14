@@ -29,7 +29,7 @@
     "asset": "apt_gbc.bin",
     "description": "Emulador GBC para T-Watch Ultra",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/gbc.png",
-    "size": 950000
+    "size": 835498
   },
   {
     "id": "ssh",
@@ -40,7 +40,7 @@
     "asset": "apt_ssh.bin",
     "description": "Cliente para acesso remoto via SSH",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/ssh.png",
-    "size": 950000
+    "size": 1463210
   },
   {
     "id": "nes",
