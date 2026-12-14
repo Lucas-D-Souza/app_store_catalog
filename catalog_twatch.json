@@ -54,6 +54,17 @@
     "size": 918282
   },
   {
+    "id": "sms",
+    "name": "SMS",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_sms",
+    "asset": "apt_sms.bin",
+    "description": "Emulador Sega Master System para T-Watch Ultra",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/sms.png",
+    "size": 874986
+  },
+  {
     "id": "bruce",
     "name": "Bruce Firmware",
     "version": "1.9.0",
