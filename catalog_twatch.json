@@ -23,7 +23,7 @@
   {
     "id": "gbc",
     "name": "Game Boy Color",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "type": "app",
     "repo": "apt_gbc",
     "asset": "apt_gbc.bin",
@@ -34,7 +34,7 @@
   {
     "id": "ssh",
     "name": "SSH Client",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "type": "app",
     "repo": "apt_ssh",
     "asset": "apt_ssh.bin",
