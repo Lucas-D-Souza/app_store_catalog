@@ -34,13 +34,13 @@
   {
     "id": "ssh",
     "name": "SSH Client",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "type": "app",
     "repo": "apt_ssh",
     "asset": "apt_ssh.bin",
     "description": "Cliente para acesso remoto via SSH",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/ssh.png",
-    "size": 1477974
+    "size": 1487954
   },
   {
     "id": "nes",
