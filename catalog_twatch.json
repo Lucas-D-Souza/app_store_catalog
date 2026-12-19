@@ -21,6 +21,17 @@
     "size": 677000
   },
   {
+    "id": "net",
+    "name": "Net Analizer",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_net",
+    "asset": "apt_net.bin",
+    "description": "Análise e Diagnóstico de Rede",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/net.png",
+    "size": 1511206
+  },
+  {
     "id": "gbc",
     "name": "Game Boy Color",
     "version": "1.0.2",
