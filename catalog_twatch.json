@@ -2,12 +2,12 @@
   {
     "id": "factory",
     "name": "T-Watch Factory OS",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "type": "sys",
     "repo": "app_factory",
     "asset": "apt_factory.bin",
     "description": "Sistema base ESP-Brookesia",
-    "size": 3564812
+    "size": 3601352
   },
   {
     "id": "flasher",
