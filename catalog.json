@@ -7,7 +7,7 @@
     "repo": "app_factory",
     "asset": "apt_factory_ws206.bin",
     "description": "Sistema base ESP-Brookesia",
-    "size": 3435680
+    "size": 3435696
   },
   {
     "id": "flasher",
@@ -18,7 +18,7 @@
     "asset": "apt_flasher_ws206.bin",
     "hidden": true,
     "description": "Gravador seguro da particao factory",
-    "size": 682736
+    "size": 682752
   },
   {
     "id": "net",
@@ -29,7 +29,7 @@
     "asset": "apt_net_ws206.bin",
     "description": "Analise e Diagnostico de Rede",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/net.png",
-    "size": 1495040
+    "size": 1495056
   },
   {
     "id": "gbc",
@@ -40,7 +40,7 @@
     "asset": "apt_gbc_ws206.bin",
     "description": "Emulador GBC para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/gbc.png",
-    "size": 1311776
+    "size": 1311840
   },
   {
     "id": "ssh",
@@ -51,7 +51,7 @@
     "asset": "apt_ssh_ws206.bin",
     "description": "Cliente para acesso remoto via SSH",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/ssh.png",
-    "size": 1471264
+    "size": 1471280
   },
   {
     "id": "nes",
@@ -62,7 +62,7 @@
     "asset": "apt_nes_ws206.bin",
     "description": "Emulador NES para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/nes.png",
-    "size": 1392048
+    "size": 1392112
   },
   {
     "id": "sms",
@@ -73,7 +73,7 @@
     "asset": "apt_sms_ws206.bin",
     "description": "Emulador Master System para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/sms.png",
-    "size": 1352528
+    "size": 1352592
   },
   {
     "id": "pce",
@@ -84,7 +84,7 @@
     "asset": "apt_pce_ws206.bin",
     "description": "Emulador PC Engine para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/pce.png",
-    "size": 1322592
+    "size": 1322656
   },
   {
     "id": "snes",
@@ -95,7 +95,7 @@
     "asset": "apt_snes_ws206.bin",
     "description": "Emulador Super Nintendo para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/snes.png",
-    "size": 1510848
+    "size": 1510896
   },
   {
     "id": "md",
@@ -106,7 +106,7 @@
     "asset": "apt_md_ws206.bin",
     "description": "Emulador Mega Drive para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/md.png",
-    "size": 1858304
+    "size": 1858368
   },
   {
     "id": "doom",
@@ -117,6 +117,6 @@
     "asset": "apt_doom_ws206.bin",
     "description": "Emulador DOOM para Waveshare 2.06",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/doom.png",
-    "size": 1728032
+    "size": 1728096
   }
 ]
