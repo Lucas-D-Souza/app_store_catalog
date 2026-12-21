@@ -1,9 +1,122 @@
 [
-  { "id": "doom", "name": "DOOM Classic", "version": "1.0.0", "type": "app" },
-  { "id": "gbc", "name": "Game Boy Color", "version": "1.0.0", "type": "app" },
-  { "id": "explorer", "name": "Web Explorer", "version": "1.0.1", "type": "app" },
-  { "id": "ssh", "name": "SSH Client", "version": "1.0.0", "type": "app" },
-  { "id": "retrocore", "name": "Retro Core", "version": "1.0.0", "type": "app" },
-  { "id": "updater", "name": "App Store", "version": "1.0.1", "type": "app" },
-  { "id": "factory", "name": "Factory Firmware", "version": "1.0.0", "type": "sys" }
+  {
+    "id": "factory",
+    "name": "Waveshare Factory OS",
+    "version": "1.0.7",
+    "type": "sys",
+    "repo": "app_factory",
+    "asset": "apt_factory_ws206.bin",
+    "description": "Sistema base ESP-Brookesia",
+    "size": 3435680
+  },
+  {
+    "id": "flasher",
+    "name": "Factory Flasher",
+    "version": "1.0.0",
+    "type": "tool",
+    "repo": "apt_flasher",
+    "asset": "apt_flasher_ws206.bin",
+    "hidden": true,
+    "description": "Gravador seguro da particao factory",
+    "size": 682736
+  },
+  {
+    "id": "net",
+    "name": "Net Analizer",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_net",
+    "asset": "apt_net_ws206.bin",
+    "description": "Analise e Diagnostico de Rede",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/net.png",
+    "size": 1495040
+  },
+  {
+    "id": "gbc",
+    "name": "Game Boy Color",
+    "version": "1.0.2",
+    "type": "app",
+    "repo": "apt_gbc",
+    "asset": "apt_gbc_ws206.bin",
+    "description": "Emulador GBC para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/gbc.png",
+    "size": 1311776
+  },
+  {
+    "id": "ssh",
+    "name": "SSH Client",
+    "version": "1.0.3",
+    "type": "app",
+    "repo": "apt_ssh",
+    "asset": "apt_ssh_ws206.bin",
+    "description": "Cliente para acesso remoto via SSH",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/ssh.png",
+    "size": 1471264
+  },
+  {
+    "id": "nes",
+    "name": "NES",
+    "version": "1.0.1",
+    "type": "app",
+    "repo": "apt_nes",
+    "asset": "apt_nes_ws206.bin",
+    "description": "Emulador NES para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/nes.png",
+    "size": 1392048
+  },
+  {
+    "id": "sms",
+    "name": "Master System",
+    "version": "1.0.1",
+    "type": "app",
+    "repo": "apt_sms",
+    "asset": "apt_sms_ws206.bin",
+    "description": "Emulador Master System para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/sms.png",
+    "size": 1352528
+  },
+  {
+    "id": "pce",
+    "name": "PC Engine",
+    "version": "1.0.1",
+    "type": "app",
+    "repo": "apt_pce",
+    "asset": "apt_pce_ws206.bin",
+    "description": "Emulador PC Engine para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/pce.png",
+    "size": 1322592
+  },
+  {
+    "id": "snes",
+    "name": "Super Nintendo",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_snes",
+    "asset": "apt_snes_ws206.bin",
+    "description": "Emulador Super Nintendo para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/snes.png",
+    "size": 1510848
+  },
+  {
+    "id": "md",
+    "name": "Mega Drive",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_md",
+    "asset": "apt_md_ws206.bin",
+    "description": "Emulador Mega Drive para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/md.png",
+    "size": 1858304
+  },
+  {
+    "id": "doom",
+    "name": "DOOM",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_doom",
+    "asset": "apt_doom_ws206.bin",
+    "description": "Emulador DOOM para Waveshare 2.06",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/doom.png",
+    "size": 1728032
+  }
 ]
