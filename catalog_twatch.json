@@ -7,7 +7,7 @@
     "repo": "app_factory",
     "asset": "apt_factory.bin",
     "description": "Sistema base ESP-Brookesia",
-    "size": 3635712
+    "size": 3635808
   },
   {
     "id": "flasher",
