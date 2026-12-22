@@ -12,13 +12,13 @@
   {
     "id": "flasher",
     "name": "Factory Flasher",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "type": "tool",
     "repo": "apt_flasher",
     "asset": "apt_flasher.bin",
     "hidden": true,
     "description": "Gravador seguro da particao factory",
-    "size": 677000
+    "size": 693680
   },
   {
     "id": "net",
