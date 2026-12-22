@@ -2,12 +2,12 @@
   {
     "id": "factory",
     "name": "Waveshare Factory OS",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "type": "sys",
     "repo": "app_factory",
     "asset": "apt_factory_ws206.bin",
     "description": "Sistema base ESP-Brookesia",
-    "size": 3435696
+    "size": 3465392
   },
   {
     "id": "flasher",
