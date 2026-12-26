@@ -18,7 +18,7 @@
     "asset": "apt_flasher_ws206.bin",
     "hidden": true,
     "description": "Gravador seguro da particao factory",
-    "size": 684816
+    "size": 685104
   },
   {
     "id": "net",
