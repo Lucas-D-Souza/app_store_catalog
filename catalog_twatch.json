@@ -12,7 +12,7 @@
   {
     "id": "flasher",
     "name": "Factory Flasher",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "type": "tool",
     "repo": "apt_flasher",
     "asset": "apt_flasher.bin",
