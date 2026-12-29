@@ -120,6 +120,17 @@
     "size": 1858368
   },
   {
+    "id": "print",
+    "name": "3D Printer",
+    "version": "1.0.0",
+    "type": "app",
+    "repo": "apt_print",
+    "asset": "apt_print.bin",
+    "description": "Monitor de impressora 3D",
+    "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/print.png",
+    "size": 1654416
+  },
+  {
     "id": "doom",
     "name": "DOOM",
     "version": "1.0.0",
