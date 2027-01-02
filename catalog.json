@@ -122,13 +122,13 @@
   {
     "id": "print",
     "name": "3D Printer",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "type": "app",
     "repo": "apt_print",
     "asset": "apt_print_ws206.bin",
     "description": "Monitor de impressora 3D",
     "icon_url": "https://raw.githubusercontent.com/Lucas-D-Souza/app_store_catalog/main/icons/print.png",
-    "size": 1638416
+    "size": 1638192
   },
   {
     "id": "doom",
